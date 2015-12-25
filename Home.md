@@ -1,0 +1,3 @@
+*Motivation*
+
+This month, December 2015, my roommate and best friend Jeff showed me an amazingly addicting card name (still unsure on whether to mention it). I quickly discovered that I'm pretty bad at the game. However, I am very motivated to become a great coder and statistician. I will now build a simulator for this game. Future goals include using this simulator to build different kinds of models for deeper understanding of various topics.
